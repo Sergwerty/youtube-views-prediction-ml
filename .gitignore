@@ -1,0 +1,18 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Scraping checkpoint (temporary)
+data/youtube_raw_partial.csv
+data/youtube_raw_extension_partial.csv
+
+# Website
+webapp/frontend/node_modules/
+.pytest_cache/

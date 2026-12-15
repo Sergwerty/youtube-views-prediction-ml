@@ -1,0 +1,11 @@
+.venv
+venv
+**/__pycache__
+**/node_modules
+webapp/frontend/dist
+.ipynb_checkpoints
+.idea
+.vscode
+figures
+*.ipynb
+.git
