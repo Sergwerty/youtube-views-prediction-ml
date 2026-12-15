@@ -1,0 +1,8 @@
+# Website: FastAPI backend that serves the API and the built React frontend
+fastapi==0.168.1
+uvicorn==0.57.0
+# the models were fitted and saved with these versions; keep them in step with the notebook
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0

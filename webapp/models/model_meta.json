@@ -1,0 +1,10 @@
+{
+  "sklearn_version": "1.9.1",
+  "typical_error_log": 1.3480869312226231,
+  "popular_threshold_views_per_day": 90298.38666666669,
+  "decision_threshold": 0.56,
+  "lasso_alpha": 0.05,
+  "logreg_C": 1,
+  "training_videos": 1934,
+  "training_channels": 93
+}
