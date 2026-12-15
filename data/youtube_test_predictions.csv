@@ -1,0 +1,462 @@
+video_id,title,channel,category,actual_views,predicted_views,residual_log,popular_actual,popular_predicted,popular_probability
+gpzmn4ZoB5k,Adele - To Be Loved,AdeleVEVO,Music,12376104.0,7295402.0,0.529,0,0,0.118
+2AxRO7EJX9I,Adele - Cry Your Heart Out (Official Lyric Video),AdeleVEVO,Music,7641384.0,4720472.0,0.482,0,0,0.074
+axUh_2fTLe4,Adele - I Drink Wine (Official Lyric Video),AdeleVEVO,Music,41344859.0,6023917.0,1.926,0,0,0.1
+PfwIpoVMvNs,Adele - Oh My God (Official Lyric Video),AdeleVEVO,Music,33896754.0,5375471.0,1.841,0,0,0.087
+EFIfRhk8NRc,Adele - Strangers By Nature (Official Lyric Video),AdeleVEVO,Music,9642209.0,4090199.0,0.858,0,0,0.066
+jptpkiCVfAs,Adele - Woman Like Me (Official Lyric Video),AdeleVEVO,Music,9787519.0,5750075.0,0.532,0,0,0.092
+oPmMUZbnc3o,Adele - Love Is A Game (Official Lyric Video),AdeleVEVO,Music,14543164.0,5430546.0,0.985,0,0,0.091
+yoHS2T32Z5o,Adele - Hold On (Official Lyric Video),AdeleVEVO,Music,16709645.0,6038232.0,1.018,0,0,0.108
+X-yIEMduRXk,Adele - Easy On Me (Official Lyric Video),AdeleVEVO,Music,535707302.0,4990052.0,4.676,1,0,0.083
+w6VpznmUoaM,Adele - Can I Get It (Official Lyric Video),AdeleVEVO,Music,11149871.0,5041219.0,0.794,0,0,0.077
+_dlExeOyFh4,Adele - To Be Loved (Official Lyric Video),AdeleVEVO,Music,36998403.0,5996157.0,1.82,0,0,0.102
+zIF70l1zUKU,Adele - My Little Love (Official Lyric Video),AdeleVEVO,Music,22578352.0,5358797.0,1.438,0,0,0.093
+vjtbafmOjcY,Adele - All Night Parking (with Erroll Garner) Interlude (Official Lyric Video),AdeleVEVO,Music,6595321.0,2502086.0,0.969,0,0,0.031
+ffcitRgiNDs,Adele - Easy On Me (Live at the NRJ Awards 2021),AdeleVEVO,Music,216270891.0,2963303.0,4.29,1,0,0.05
+cc9CDz320KE,Adele - Oh My God (Clip),Adele,Music,1474657.0,4133711.0,-1.031,0,0,0.036
+niG3YMU6jFk,Adele - Oh My God (Official Video),AdeleVEVO,Music,132039942.0,5801954.0,3.125,0,0,0.047
+LwXQ7WUh-D0,Adele - I Drink Wine (Live at The BRIT Awards 2022),AdeleVEVO,Music,55262803.0,4056898.0,2.612,0,0,0.04
+P6sfmUTpUmc,"Building makemore Part 3: Activations & Gradients, BatchNorm",Andrej Karpathy,Science & Technology,585551.0,1042763.0,-0.577,0,0,0.008
+q8SA3rM6ckI,Building makemore Part 4: Becoming a Backprop Ninja,Andrej Karpathy,Science & Technology,400337.0,1432419.0,-1.275,0,0,0.016
+jDvYDzFOK9A,Adele - I Drink Wine (Official Video),AdeleVEVO,Music,84512942.0,5102298.0,2.807,0,0,0.099
+t3YJ5hKiMQ0,Building makemore Part 5: Building a WaveNet,Andrej Karpathy,Science & Technology,312764.0,1190749.0,-1.337,0,0,0.013
+kCc8FmEb1nY,"Let's build GPT: from scratch, in code, spelled out.",Andrej Karpathy,Science & Technology,8615348.0,2163177.0,1.382,0,0,0.01
+zjkBMFhNj_g,[1hr Talk] Intro to Large Language Models,Andrej Karpathy,Science & Technology,4528197.0,2049181.0,0.793,0,0,0.035
+zduSFxRajkE,Let's build the GPT Tokenizer,Andrej Karpathy,Science & Technology,1302272.0,2138806.0,-0.496,0,0,0.02
+l8pRSuU81PU,Let's reproduce GPT-2 (124M),Andrej Karpathy,Science & Technology,1269003.0,4318753.0,-1.225,0,0,0.099
+frbLIoqDIO8,How Disc Golf Discs Are Made (MVP Manufacturing Tour) - Smarter Every Day 301,SmarterEveryDay,Science & Technology,1919583.0,4129923.0,-0.766,0,0,0.116
+sEK6wZWMbCY,Climbing Kilimanjaro - Smarter Every Day 302,SmarterEveryDay,Science & Technology,914979.0,3411900.0,-1.316,0,0,0.104
+JJofuF2zcTE,I Called the Space Station - Smarter Every Day 303,SmarterEveryDay,Science & Technology,574431.0,6327467.0,-2.399,0,0,0.252
+jDusS--bZZA,The Incredibly Unique Triple Barreled Pistol...  - Smarter Every Day 304,SmarterEveryDay,Science & Technology,1012888.0,3382368.0,-1.206,0,0,0.135
+lylCYkgC63Q,The Backwards Brain Tractor - Smarter Every Day 305,SmarterEveryDay,Science & Technology,576114.0,4330586.0,-2.017,0,0,0.189
+JVROsxtjoCw,I Explored the World's First Nuclear Power Plant (and How It Works) - Smarter Every Day 306,SmarterEveryDay,Science & Technology,3857495.0,2372705.0,0.486,0,0,0.052
+7xTGNNLPyMI,Deep Dive into LLMs like ChatGPT,Andrej Karpathy,Science & Technology,11730201.0,2271405.0,1.642,0,0,0.034
+7uOeGGseWWc,Affordable Mustang SN-95: A 90s Muscle Car for Cheap,Car Throttle,Autos & Vehicles,16351.0,229448.0,-2.641,0,0,0.002
+EWvNQjAaOHw,How I use LLMs,Andrej Karpathy,Science & Technology,3062694.0,2531014.0,0.191,0,0,0.042
+38Eq-DSpXCc,BMW M2 vs Audi RS3 - Which German GIANT Reigns SUPREME???,Car Throttle,Autos & Vehicles,86117.0,123826.0,-0.363,0,0,0.0
+E8YUJxEhRj0,Can our £1000 Suzuki Grand Vitara handle EXTREME Greenlaning!?,Car Throttle,Autos & Vehicles,59028.0,248780.0,-1.439,0,0,0.001
+8nilP--GFLY,The Unsolved Mystery of Impact Flashes - Smarter Every Day 307,SmarterEveryDay,Science & Technology,3935435.0,2635823.0,0.401,0,0,0.075
+D2UUzmmI1s8,Hot Hatch Showdown: Ford Focus ST vs VW Golf GTI Clubsport,Car Throttle,Autos & Vehicles,150414.0,323355.0,-0.765,0,0,0.003
+ovnWnzZjeA8,£250k Bentley vs Cheap Bentley - Balling On A Budget,Car Throttle,Autos & Vehicles,22721.0,471485.0,-3.033,0,0,0.011
+A8BPGF8OYOQ,New BMW M5 vs Audi RS6 GT - The Most Controversial M Car Yet...,Car Throttle,Autos & Vehicles,25738.0,354748.0,-2.623,0,0,0.006
+WNj7V4yDgBU,2024 Lexus RCF vs Cheapest RWD Lexus You Can Buy!,Car Throttle,Autos & Vehicles,17856.0,390988.0,-3.086,0,0,0.005
+Ymilo2PT6zs,I Tried to Live with the World’s Lightest Production Car (It was difficult...),Car Throttle,Autos & Vehicles,31982.0,273714.0,-2.147,0,0,0.005
+3ZTGwcHQfLY,I Tried To Make Something In America (The Smarter Scrubber Experiment) - Smarter Every Day 308,SmarterEveryDay,Science & Technology,4583362.0,2827356.0,0.483,0,0,0.114
+zAblrmSGbO8,We Drove the 'Range Rover from Temu' - Is it Worth It?,Car Throttle,Autos & Vehicles,37055.0,387702.0,-2.348,0,0,0.006
+E7e7OXQ1kAw,He Bought a £4000 Maserati - What Could Go Wrong?,Car Throttle,Autos & Vehicles,31547.0,356140.0,-2.424,0,0,0.007
+cRaKMTK7ea0,I Went Into a Nuclear Plant and It Changed How I Think About Radiation - Smarter Every Day 309,SmarterEveryDay,Science & Technology,1816844.0,2492401.0,-0.316,0,0,0.117
+R2JlGPk0XTM,How Morgan Builds £120k Sports Cars From Wood (Full Factory Build and Drive!),Car Throttle,Autos & Vehicles,49282.0,243846.0,-1.599,0,0,0.004
+L19s0Q86aVA,Why You Should Buy a £55k Ferrari Over a Golf R,Car Throttle,Autos & Vehicles,38405.0,384712.0,-2.304,0,0,0.012
+niQaILrtPfg,We Drove the Audi S3 and VW Golf R - Which Is Best?,Car Throttle,Autos & Vehicles,146725.0,308352.0,-0.743,0,0,0.006
+CSGSWPFIw0k,We Drove Every Toyota 86 - Which One is Best?,Car Throttle,Autos & Vehicles,55784.0,382427.0,-1.925,0,0,0.011
+dt_CG_xRnrY,Pompeii Changed How I Think About The Roman Empire - Smarter Every Day 310,SmarterEveryDay,Science & Technology,2118856.0,3634523.0,-0.54,0,0,0.238
+lAxW0CSUdIY,Ed Sheeran - Opening [Lyric Video],Ed Sheeran,Music,1354562.0,9854667.0,-1.984,0,1,0.598
+eqK-Gpfl1DI,Ed Sheeran - Symmetry [Lyric Video],Ed Sheeran,Music,1099286.0,6383529.0,-1.759,0,0,0.52
+gvAR0fYcANY,Ed Sheeran - War Game [Lyric Video],Ed Sheeran,Music,268864.0,7823118.0,-3.371,0,0,0.539
+tcJe02LBBns,Ed Sheeran - Heaven [Lyric Video],Ed Sheeran,Music,1065722.0,7507474.0,-1.952,0,1,0.566
+wzH3MHmIWvU,Ed Sheeran - Freedom [Lyric Video],Ed Sheeran,Music,566330.0,7445616.0,-2.576,0,1,0.561
+2pQoDR3-Fs0,We CRASHED Trying the World's Most PAINFUL Motorsport,Car Throttle,Autos & Vehicles,11566.0,357403.0,-3.431,0,0,0.007
+-hZH84Ajv2w,Ed Sheeran - Camera (Amazon Music Songline),Ed Sheeran,Music,4981548.0,3304250.0,0.411,0,0,0.245
+B4IY8Vqr9Gs,Ed Sheeran - Symmetry (Looper Performance Live from Old Delhi),Ed Sheeran,Music,708128.0,3092286.0,-1.474,0,0,0.263
+dKZEoDKInYk,We Found Toyota's HIDDEN Car Collection! - Toyota Heritage Tour,Car Throttle,Autos & Vehicles,13705.0,234664.0,-2.84,0,0,0.004
+I2ibMq0asZA,Ed Sheeran - Camera (KidSuper Studios Presents: Blank Canvas),Ed Sheeran,Music,552024.0,4983547.0,-2.2,0,0,0.423
+nKXuv5xnxaI,Ed Sheeran - Amazon Music Songline (Trailer),Ed Sheeran,Music,481671.0,2423006.0,-1.616,0,0,0.22
+1ODOqdJu5tE,Ed Sheeran & Saman Kesh on Azizam (Director's Commentary),Ed Sheeran,Music,81713.0,3695672.0,-3.812,0,0,0.396
+u8c7lSWJSi8,Ed Sheeran - Sapphire (Amazon Music Songline),Ed Sheeran,Music,738297.0,7460158.0,-2.313,0,0,0.556
+5Pa7J8q4nao,The HOTTEST Hatch OR The Baby M Car? - Mercedes AMG A45S vs BMW M2,Car Throttle,Autos & Vehicles,49373.0,120624.0,-0.893,0,0,0.001
+5yhgAq-xnRM,Ed Sheeran - Heaven (feat. Jonita) - Remix [Lyric Video],Ed Sheeran,Music,537857.0,4637579.0,-2.154,0,0,0.42
+sr63J3DiS9o,"Ed Sheeran - Don't Look Down (feat. Hanumankind, Dhee, Santhosh Narayanan) - Remix [Lyric Video]",Ed Sheeran,Music,1427824.0,2790651.0,-0.67,0,0,0.22
+32sPcsb9ClQ,Ed Sheeran - Symmetry feat. Karan Aujla (Official Music Video),Ed Sheeran,Music,17205834.0,5046772.0,1.226,0,0,0.424
+pJeCx_P8Kxw,Ed Sheeran - The Vow (Amazon Music Songline),Ed Sheeran,Music,443854.0,6440293.0,-2.675,0,0,0.533
+jzFWVnjP8p0,We Drove ALL THREE Toyota MR2s - Which One Is The Best?,Car Throttle,Autos & Vehicles,108802.0,153179.0,-0.342,0,0,0.002
+Mcgcw5Wo1bM,Ed Sheeran - Camera (Official Behind The Scenes),Ed Sheeran,Music,145175.0,4489916.0,-3.432,0,0,0.419
+v0afQ6w3Bjw,Refueling a NUCLEAR REACTOR - Smarter Every Day 311,SmarterEveryDay,Science & Technology,7596711.0,3217063.0,0.859,0,0,0.192
+TkV4pXdJjf4,Ed Sheeran - Camera feat. Flames Collective [Live from the Graham Norton Show],Ed Sheeran,Music,2048937.0,2562977.0,-0.224,0,0,0.255
+CD4FrielVVM,Ed Sheeran  - Crashing [Lyric Video],Ed Sheeran,Music,319443.0,5685326.0,-2.879,0,1,0.577
+3m2eBkcJLRc,Ed Sheeran - Fade Out [Lyric Video],Ed Sheeran,Music,147797.0,5737025.0,-3.659,0,1,0.575
+BEhZdSd3jqI,Ed Sheeran - Rapture [Lyric Video],Ed Sheeran,Music,135816.0,6798282.0,-3.913,0,1,0.624
+DwyTzloYoqo,Ed Sheeran - Spiral [Lyric Video],Ed Sheeran,Music,179887.0,6411450.0,-3.574,0,1,0.616
+OkbFCXUWdZM,Ed Sheeran - Lights Out [Lyric Video],Ed Sheeran,Music,176604.0,6559864.0,-3.615,0,1,0.598
+WbqG5vNNtLY,Ed Sheeran - Skeletons [Lyric Video],Ed Sheeran,Music,634239.0,5952754.0,-2.239,0,1,0.591
+YkbXbyJ99EE,Ed Sheeran - I Don't Wanna Go To Bed [Lyric Video],Ed Sheeran,Music,319505.0,4918012.0,-2.734,0,0,0.468
+vcm5IlZW3dY,Ed Sheeran - Satellite [Lyric Video],Ed Sheeran,Music,255963.0,5848782.0,-3.129,0,1,0.588
+x-HCaGvU3Qk,Ed Sheeran - Technicolour [Lyric Video],Ed Sheeran,Music,433523.0,5344232.0,-2.512,0,1,0.561
+WEIiNZ5w0PQ,Ed Sheeran – The Mathematics Tour (2022–2025) | Wrap Up,Ed Sheeran,Music,744805.0,4273557.0,-1.747,0,1,0.614
+XwBZx1cXEdM,Why Do Spinning Things Do This? - Smarter Every Day 312,SmarterEveryDay,Science & Technology,1352706.0,2911332.0,-0.767,0,0,0.148
+-0JKHuzJ67A,Everything About Disc Golf Aerodynamics - Smarter Every Day 313,SmarterEveryDay,Science & Technology,968819.0,3753138.0,-1.354,0,0,0.32
+rFSiI_Znz5w,Loop Tour Diaries - Australia & New Zealand 2026,Ed Sheeran,Music,270399.0,3002914.0,-2.407,0,0,0.517
+WtQ64nSbdY4,What Everyone Sees... But I Don't (The Johari Window) - Smarter Every Day 314,SmarterEveryDay,Science & Technology,1108951.0,2081596.0,-0.63,0,0,0.2
+udEBWcciYiY,NASA's Artemis II Crew Visits the U.S. Capitol,NASA,Science & Technology,42314.0,1123677.0,-3.279,0,0,0.095
+tQcNSJc8gEg,Moon Base: Humanity's First Outpost on the Lunar Surface (Official NASA Trailer),NASA,Science & Technology,247883.0,550286.0,-0.797,0,0,0.043
+5lCWqEFVzbY,"They Call it ""The Taco Turn"" and it's Genius - Smarter Every Day 315",SmarterEveryDay,Science & Technology,1344528.0,2387077.0,-0.574,0,0,0.364
+3Yqi3D4b2RQ,NASA’s Artemis III Announcement (Official NASA Trailer),NASA,Science & Technology,740665.0,1324375.0,-0.581,0,0,0.148
+yhUTCeZ1cIc,Loop Tour Diaries - Latin America (May 2026),Ed Sheeran,Music,165432.0,2518852.0,-2.723,0,1,0.597
+QONgJurkigk,Introducing Artemis III,NASA,Science & Technology,387900.0,1521893.0,-1.367,0,0,0.191
+G-GD8SQ0AvU,"Artemis III Announcement Recap: Crew, Mission Details, and What’s Next",NASA,Science & Technology,93514.0,823228.0,-2.175,0,0,0.087
+vEGCwewThrs,Lamine Yamal joins UNICEF as a Goodwill Ambassador | UNICEF,UNICEF,Nonprofits & Activism,2923.0,49128.0,-2.821,0,0,0.001
+_9kNs3Nr_js,Turning streets into playgrounds,UNICEF,Nonprofits & Activism,758085.0,89254.0,2.139,0,0,0.003
+CtbcewY9sCM,2026 Stanford Commencement Highlights,Stanford,Education,11625.0,147475.0,-2.54,0,0,0.01
+6CyVl1_Wdqw,Stanford’s 135th Commencement ceremony,Stanford,Education,4593.0,366444.0,-4.379,0,0,0.049
+9Oroon10M8s,"Meet Gabrielle Edelin, '26",Stanford,Education,3477.0,217169.0,-4.134,0,0,0.017
+q0PR1sKZuFk,2026 Stanford Commencement Ceremony,Stanford,Education,6948.0,367161.0,-3.967,0,0,0.045
+84id2dzpwU0,Astronauts on the Space Station Celebrate the 2026 FIFA World Cup,NASA,Science & Technology,51334.0,1101054.0,-3.066,0,0,0.199
+URz38otVx1w,Who Is AI Being Built For? Children Must Be Part of the Answer | UNICEF,UNICEF,Nonprofits & Activism,1343.0,39299.0,-3.376,0,0,0.001
+5sEPzNrIkSA,"Meet Samir Banerjee, '26",Stanford,Education,87769.0,179525.0,-0.716,0,0,0.013
+2gzXcuKZyTY,Ebola is back. Here's what Francine is coordinating on the ground | UNICEF,UNICEF,Nonprofits & Activism,778.0,39520.0,-3.927,0,0,0.001
+75-H-i9ctkE,Independence Day Wishes from the Space Station,NASA,Science & Technology,45492.0,1260535.0,-3.322,0,0,0.21
+aRSBZN2UF0Q,Moon Base: June 2026 Update,NASA,Science & Technology,214173.0,1293430.0,-1.798,0,0,0.237
+k-4oyFJcu5I,Loop Tour Diaries - North America (June & July 2026),Ed Sheeran,Music,377501.0,1444953.0,-1.342,0,0,0.476
+1hD2OLQlWGg,"Every time you play Chiquitita, you help protect children like Mercedes | UNICEF",UNICEF,Nonprofits & Activism,1999.0,31316.0,-2.751,0,0,0.001
+vS6HEes8daw,The PROBLEM with Capitalism - Smarter Every Day 316,SmarterEveryDay,Science & Technology,2962229.0,3406330.0,-0.14,0,1,0.585
+krNP8RlDsbw,Red gold: The world's most expensive spice - Carolyn Beans,TED-Ed,Education,358177.0,1173505.0,-1.187,0,0,0.148
+29ixFQIGZaY,2026 Total Solar Eclipse (Official NASA Trailer),NASA,Science & Technology,863489.0,898306.0,-0.04,0,0,0.195
+SiW8ZsalYIQ,Behind the science in Stanford’s Nanopatterning Cleanroom,Stanford,Education,14172.0,127909.0,-2.2,0,0,0.011
+Eo5w2S-h5dI,The Gaming Market is Starting to Break.,Mrwhosetheboss,Science & Technology,12473065.0,3767155.0,1.197,1,1,0.63
+cDKPbMaLTA4,Recreating ITS - Computerphile,Computerphile,Education,15908.0,333593.0,-3.043,0,0,0.037
+-61qDRPG3to,"The fastest way to board a plane, according to mathematics - Rachel Yang",TED-Ed,Education,415128.0,859372.0,-0.728,0,0,0.118
+Sempwv5MPMQ,NASA Moon Base: Lunar Landers (August 2026 Update),NASA,Science & Technology,518706.0,1185344.0,-0.826,0,0,0.311
+Q5_BtWc-G7Y,How to Photograph a Total Solar Eclipse,NASA,Science & Technology,72634.0,810123.0,-2.412,0,0,0.196
+2A1IEBFt6Xg,How do Maglev trains work? - Ning Zhao,TED-Ed,Education,373942.0,1434733.0,-1.345,0,0,0.173
+oaaOwLnuyPU,Google Pixel 11 Hands on - The Phone Crisis Begins.,Mrwhosetheboss,Science & Technology,3978935.0,2035118.0,0.67,0,0,0.512
+n3F996g8wjg,The Honor Robot Phone is absolutely insane.,Mrwhosetheboss,Science & Technology,5386516.0,2930655.0,0.609,0,1,0.609
+tl7KkAUdGMg,Breakfast in Bed With Kristen Stewart & Alia Shawkat,Tasty,Howto & Style,79794.0,1987476.0,-3.215,0,1,0.769
+UbAsuvO-164,"MAX POWER at NASA's Kennedy Space Center | Nov. 7-8, 2026",NASA,Science & Technology,50400.0,894051.0,-2.876,0,0,0.213
+pg7fntKLNak,Quantum Simulation & Nature - Computerphile,Computerphile,Education,28094.0,193872.0,-1.932,0,0,0.023
+l29K-ZkARmE,The Greek myth of Apollo's curse - Iseult Gillespie,TED-Ed,Education,270309.0,1121276.0,-1.423,0,0,0.181
+5mtho07OMjA,How Oysters Are Farmed,Tasty,Howto & Style,14940.0,1995877.0,-4.895,0,1,0.767
+JJPqIUiL-w4,Which Outer Banks Cast Member Makes The Best Struggle Meal?,Tasty,Howto & Style,301425.0,1314249.0,-1.472,0,1,0.616
+FkgVB19I6xw,NASA's Roman Space Telescope: A New Perspective on the Cosmos (Official NASA Trailer),NASA,Science & Technology,142257.0,326113.0,-0.83,0,0,0.058
+QyRqlTV60zM,Plato’s infamous Ship of State thought experiment - Michael Vazquez,TED-Ed,Education,587533.0,919080.0,-0.447,0,0,0.15
+DNRYkBMaf3Y,I Tested YouTubers' Favourite Products,Mrwhosetheboss,Science & Technology,8296063.0,2632031.0,1.148,0,1,0.566
+xs5iOwkX9fU,Why CPU Time ≠ Wall Clock Time! - Computerphile,Computerphile,Education,156529.0,234355.0,-0.404,0,0,0.022
+VbZBOM83UQ4,"Coyote Vs Acme Cast Tries To Snack Silently Ft. Lana Condor, John Cena, Will Forte",Tasty,Howto & Style,48428.0,718804.0,-2.697,0,0,0.473
+1icdW32gS8A,President Donald J. Trump Calls the International Space Station Crew,NASA,Science & Technology,120165.0,698663.0,-1.76,0,0,0.208
+Y53zd60CZvc,How to Make Perfect Iced Coffee at Home,Tasty,Howto & Style,172433.0,1915766.0,-2.408,0,1,0.808
+8NOLpgadWXc,NASA's Artemis II Astronauts Receive the Congressional Space Medal of Honor,NASA,Science & Technology,91914.0,839102.0,-2.211,0,0,0.244
+AMzHGmgjQfo,S10 E21: Elon Musk & Season Finale: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1120318.0,398612.0,1.033,0,0,0.06
+6o3m9Bw67Os,NASA's Nancy Grace Roman Space Telescope Launches (Official NASA Recap),NASA,Science & Technology,218127.0,449388.0,-0.723,0,0,0.103
+JOs-q7rXqdk,4 ways to tell a great story,TED-Ed,Education,608750.0,1653468.0,-0.999,0,0,0.46
+_oXt3-YDih4,Artemis Origins: Humanity's Return to the Moon,NASA,Science & Technology,93002.0,856236.0,-2.22,0,0,0.286
+Dbm_SqvCI58,Who is responsible for protecting children online? | UNICEF,UNICEF,Nonprofits & Activism,5929888.0,43030.0,4.926,0,0,0.002
+kVXp6UNVPTo,How Watermarks Track AI Generated Content - Computerphile,Computerphile,Education,541784.0,222066.0,0.892,0,0,0.04
+BSdEiOYvKpE,"What are tariffs, and how do they work?",TED-Ed,Education,797719.0,1558820.0,-0.67,0,0,0.3
+Xw-99XMJ2ig,Japanese vs American School Lunch,Tasty,Howto & Style,187916.0,2175784.0,-2.449,0,1,0.85
+MVt2139voxk,"For Earth, With Love: Artemis II",NASA,Science & Technology,443799.0,1447051.0,-1.182,0,0,0.428
+jHKf1eHp3eQ,Artemis III: Our Next Step Back to the Moon,NASA,Science & Technology,159099.0,977499.0,-1.815,0,0,0.291
+90Kgw_SvK4w,What It Takes,NASA,Science & Technology,334133.0,1963698.0,-1.771,0,1,0.572
+vuy77hYdvwk,Every Pennsylvania Kid Knows This Breakfast — Here’s How to Make It,Tasty,Howto & Style,75800.0,923872.0,-2.5,0,1,0.633
+VTLnDqjfRZQ,"I spent $12,000 on the THINNEST Tech",Mrwhosetheboss,Science & Technology,22886602.0,2143868.0,2.368,1,0,0.536
+_gP3aXvNmv8,Ever walk into a room and forget what you were doing? - Gabriel Radvansky,TED-Ed,Education,1033757.0,666074.0,0.44,0,0,0.11
+IwZVXmQdX1E,NASA Moon Base: The First Six Months,NASA,Science & Technology,535733.0,839907.0,-0.45,0,0,0.246
+Mcst8RNYSvk,Introducing StanfordNext,Stanford,Education,77357.0,174732.0,-0.815,0,0,0.03
+5pV3D14y1FQ,iPhone Duo/18 Pro Hands On - I wasn’t ready,Mrwhosetheboss,Science & Technology,17256348.0,2073990.0,2.119,1,1,0.623
+iuHddnIzKRA,The AI Language We Can't Read: Neuralese ft. Rob Miles - Computerphile,Computerphile,Education,689104.0,165966.0,1.424,0,0,0.027
+I8XaYkRW1tA,Why do some people have a better sense of direction than others? - Oliver Baumann,TED-Ed,Education,1626556.0,729201.0,0.802,0,0,0.129
+zqf2X-4gt_Y,How To Make Lechon Kawali (Filipino Crispy Pork),Tasty,Howto & Style,217803.0,1417710.0,-1.873,0,1,0.775
+481VBe6YHpE,Stanford researchers track hidden metals in wildfire smoke,Stanford,Education,6795.0,81641.0,-2.486,0,0,0.012
+JfSG9G4KJUc,8 favorite spots on the Stanford campus ☀️,Stanford,Education,20318.0,94050.0,-1.532,0,0,0.021
+EMbZ72cCAzI,How to explain something complicated,TED-Ed,Education,678316.0,1483517.0,-0.783,0,0,0.409
+n6hPB3Arr_M,iPhone 18 Pro Unboxing - This Needs Explaining,Mrwhosetheboss,Science & Technology,11327007.0,1371562.0,2.111,1,0,0.484
+L3rYGmBDt9Y,The Class of 2030 arrives on the Farm,Stanford,Education,21935.0,127272.0,-1.758,0,0,0.03
+2HEnBMsp_sY,President Levin’s remarks at Opening Convocation,Stanford,Education,13693.0,148459.0,-2.383,0,0,0.03
+bHB5iiDDJ-s,Why is it so easy for birds to spread illness? - Benjamin Anderson,TED-Ed,Education,497276.0,920266.0,-0.616,0,0,0.198
+sW-fOKQQsNU,Is It Vegan? — Breakfast Edition ft. LaTocha,Tasty,Howto & Style,45859.0,1583619.0,-3.542,0,1,0.737
+PjAyUhf52D0,iPhone 18 Pro Review - My Last iPhone?,Mrwhosetheboss,Science & Technology,6224478.0,1924650.0,1.174,0,0,0.518
+QPFpZUoe2io,Nine-year-old Derwimar's life in Venezuela after the earthquakes | UNICEF,UNICEF,Nonprofits & Activism,865287.0,44290.0,2.972,0,0,0.004
+u3okFc5ugi0,Sneaky Snacks With Tiny Fugitives Cast,Tasty,Howto & Style,36427.0,1787227.0,-3.893,0,1,0.835
+RIz9lOW1k5s,A Kid Went Grocery Shopping — Now Two Chefs Have to Make the Ultimate Tea Party Spread,Tasty,Howto & Style,175810.0,985067.0,-1.723,0,1,0.686
+t5h7sz3x22A,"Impact of funding cuts, climate change, and drought on children in Somalia | UNICEF",UNICEF,Nonprofits & Activism,2329.0,39707.0,-2.836,0,0,0.004
+Oz0y4CdYmvI,S13 E23: UnitedHealthcare & UnitedHealth Group: 9/20/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,803277.0,246997.0,1.179,0,0,0.046
+h1pXm0GjLho,UnitedHealthcare & UnitedHealth Group: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,6121878.0,295659.0,3.03,0,0,0.044
+eYBEJBfq_Zs,Xiaomi made an iPhone Duo. It’s Unhinged.,Mrwhosetheboss,Science & Technology,20109441.0,1963073.0,2.327,1,1,0.602
+N2uQWfV6Jr4,4 ways to fix your attention span - Shannon Odell,TED-Ed,Education,4788113.0,1051620.0,1.516,0,0,0.372
+giTmBaNGaHw,What the Labs Kept Secret: The German Wiki & RubyGems Hacks - Computerphile,Computerphile,Education,203814.0,134161.0,0.418,0,0,0.024
+cM2zQlXRepM,"President Levin in conversation with Jared Hammerstrom, ’27, and Celeste Vargas, ’27",Stanford,Education,11726.0,68300.0,-1.762,0,0,0.014
+jG7ULeWUfDw,Do we actually know how magnets work? - Rachel Yang,TED-Ed,Education,527351.0,1174655.0,-0.801,0,0,0.28
+pXypQ6d_iDg,INSIDE a Nuclear Reactor Core - Smarter Every Day 317,SmarterEveryDay,Science & Technology,2128331.0,2187034.0,-0.027,0,1,0.668
+F0McgnLoqFg,How To Make Abuelita’s Arroz Con Gandules | No One Does It Like Abuelita,Tasty,Howto & Style,62981.0,1125250.0,-2.883,0,1,0.759
+iXSKsjpiClQ,S13 E24: Texas Midterms & Brazil Elections 2026: 9/27/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1242085.0,236774.0,1.657,0,0,0.049
+MIYCek92ICQ,Brazil Elections 2026: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,5267195.0,351633.0,2.707,0,0,0.083
+z3Y-gsBKChc,Why are AI data centers using so much electricity? - Sajan Saini,TED-Ed,Education,665906.0,736900.0,-0.101,0,0,0.172
+Mzbtj5nkMXI,The Buckmaster Interview (Navier-Stokes) - Numberphile,Numberphile,Science & Technology,461663.0,582759.0,-0.233,0,0,0.245
+S6PqsZ65Mg4,Implementing Undo - Computerphile,Computerphile,Education,215608.0,230324.0,-0.066,0,0,0.07
+ErAqN6gXqZQ,NASA's SpaceX Crew-13 Mission (Official NASA Trailer),NASA,Science & Technology,109061.0,588600.0,-1.686,0,0,0.295
+fCTTw6hsXvI,"Three generations of women in India, one story of change | UNICEF",UNICEF,Nonprofits & Activism,1793.0,45572.0,-3.235,0,0,0.006
+G3hXvByzLHs,6 ways to be more persuasive,TED-Ed,Education,325438.0,1736607.0,-1.675,0,1,0.662
+rVqjd3c64KY,Can The Best Of The Best Cast Snack Silently?,Tasty,Howto & Style,88414.0,1335998.0,-2.715,0,1,0.765
+95335U-cUh8,Big News in Polyhedra - Numberphile,Numberphile,Science & Technology,324936.0,952989.0,-1.076,0,0,0.447
+niG3HM7cYEY,Breakfast In Bed With Alan Cumming,Tasty,Howto & Style,77865.0,2070624.0,-3.281,0,1,0.913
+eJaySIQaDsQ,S13 E25: Midterms & The Secret Service: 10/4/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1242813.0,262387.0,1.555,0,0,0.069
+XQ-Xnzj_uz4,The Secret Service: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,7125606.0,377556.0,2.938,1,0,0.085
+EiRskjLl_lY,2026 Stanford Nobel Prize Press Conference: Karl Deisseroth,Stanford,Education,117358.0,106435.0,0.098,0,0,0.036
+LiiKmHpoQjE,Karl Deisseroth on winning the 2026 Nobel Prize in physiology or medicine,Stanford,Education,2674463.0,57196.0,3.845,0,0,0.015
+JjhrN0FcHpM,Why is Queen Victoria so controversial? - Carolyn Harris,TED-Ed,Education,512446.0,761348.0,-0.396,0,0,0.222
+7XkJgbjQExM,"Does Maryland Make The Best Crab Cakes In America? | My State, My Plate",Tasty,Howto & Style,53235.0,570964.0,-2.373,0,0,0.509
+W0jPTqIo5oE,Race Conditions on a Human Scale - Computerphile,Computerphile,Education,127329.0,194747.0,-0.425,0,0,0.069
+h6CmKF-mN2U,Which is better: Buying or renting a home? - Ella Feldman,TED-Ed,Education,812009.0,905685.0,-0.109,0,0,0.296
+yL4DGG5CoJk,How To Make Shepherd's Pie,Tasty,Howto & Style,85251.0,1794724.0,-3.047,0,1,0.895
+nQdXp6HKKik,I tested the most Futuristic Tech - it scared me.,Mrwhosetheboss,Science & Technology,25963406.0,2609231.0,2.298,1,1,0.812
+d_DnFsuIWtA,S13 E26: Kimberly Guilfoyle & Generic Drugs: 10/11/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1315124.0,225879.0,1.762,0,0,0.066
+TM1EbMKhT4Y,Generic Drugs: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,5496684.0,365546.0,2.711,0,0,0.093
+o1L_yHE9-As,Is It Vegan? Date Night Desserts,Tasty,Howto & Style,46826.0,801073.0,-2.839,0,1,0.65
+1uTRlM6MbMo,How to present your ideas effectively,TED-Ed,Education,335331.0,1141579.0,-1.225,0,0,0.498
+cPxnWRp4oPo,Conservation of electric energy | AP Physics | Khan Academy,Khan Academy,Education,29289.0,366094.0,-2.526,0,0,0.198
+Zh86i_azaQw,The End of Mathematical Mountain Climbing - Numberphile,Numberphile,Science & Technology,232933.0,336814.0,-0.369,0,0,0.182
+5b3n-u_0QAI,Planetary Defenders: This Is Not an Exercise,NASA,Science & Technology,702704.0,1139035.0,-0.483,0,1,0.664
+WqrwAFs-fq0,Multiplayer Gaming & Flight Simulation - Computerphile,Computerphile,Education,135253.0,182401.0,-0.299,0,0,0.068
+bAnwMdfcMVw,No More Heroes - Terence Tao Talks to Numberphile About AI,Numberphile,Science & Technology,1282243.0,473077.0,0.997,0,0,0.258
+av3zdxYvCp8,3 things to never do with a credit card,TED-Ed,Education,1246654.0,1276229.0,-0.023,0,1,0.654
+FAHve3zimBY,Mexican vs. Colombian vs. Puerto Rican vs. Salvadoran Tamales,Tasty,Howto & Style,73378.0,1042601.0,-2.654,0,1,0.852
+oxv1diiI-zA,A 6-Year-Old Picked the Groceries—Can Two Chefs Turn Them Into a Halloween Treat?,Tasty,Howto & Style,77604.0,738350.0,-2.253,0,1,0.768
+Uvy5Cs9FDLg,A New Math Meme - Numberphile,Numberphile,Science & Technology,460382.0,973562.0,-0.749,0,0,0.547
+CBVODIUnPwc,Why your favorite creator is building an app | The Vergecast,The Verge,Science & Technology,31143.0,263900.0,-2.137,0,0,0.252
+NPJ9KZqrl50,This animal could live forever… and you’ve never heard of it - Raymond Adkins,TED-Ed,Education,451505.0,485766.0,-0.073,0,0,0.263
+Zezt6EsG9WE,NASA Moon Base: Rovers and Lunar Terrain Vehicles (October 2026 Update),NASA,Science & Technology,1080444.0,517844.0,0.735,0,0,0.453
+Om3ySjFtnrA,AI is dividing the math world in two | The Vergecast,The Verge,Science & Technology,31860.0,321901.0,-2.313,0,0,0.326
+g5gptFkgBlI,iPhone Duo review (emotional),The Verge,Science & Technology,553630.0,499114.0,0.104,0,0,0.479
+Xrxy_W78SKk,iPhone Duo is Messier Than You Think,Mrwhosetheboss,Science & Technology,11365266.0,2120241.0,1.679,1,1,0.771
+h6j_ixGnpiY,How Image Watermarking Works - Computerphile,Computerphile,Education,171628.0,216945.0,-0.234,0,0,0.103
+a_4eFB8pPwI,5 sneaky ways stores get you to spend more,TED-Ed,Education,580280.0,1167003.0,-0.699,0,1,0.678
+4VVUXaeXY-E,Why Tesla needs its cars to fly | The Vergecast,The Verge,Science & Technology,30230.0,432808.0,-2.661,0,0,0.441
+lCCa5ntnfAo,iPhone Duo challenges microdramas,The Verge,Science & Technology,91715.0,485796.0,-1.667,0,0,0.487
+HqxRJft0_4I,The iPhone Duo should have been an iPad | The Vergecast,The Verge,Science & Technology,68415.0,603498.0,-2.177,0,0,0.552
+VqG26YNcLvQ,Jack’s Dining Room — Price Check Challenge,Tasty,Howto & Style,45949.0,798426.0,-2.855,0,1,0.843
+EgnAN0ZUl08,Squaring the Triangle - Numberphile,Numberphile,Science & Technology,375936.0,841808.0,-0.806,0,1,0.567
+zVwhVOB3ulU,S13 E27: The Republican Party & The Far Right: 10/25/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1033412.0,195417.0,1.665,0,0,0.076
+SnsBI4YxwIs,The Republican Party & The Far Right: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,9587773.0,240631.0,3.685,1,0,0.076
+OS-XE_gIhhQ,Files are over. All you need are URLs | The Vergecast,The Verge,Science & Technology,45210.0,285604.0,-1.843,0,0,0.291
+nXvKDYRvTno,Scary stories to watch in the dark (if you dare…),TED-Ed,Education,517297.0,1195621.0,-0.838,0,1,0.664
+ZbmAv0O_Cmg,Inside the early days of the AI revolution | The Vergecast,The Verge,Science & Technology,29595.0,289023.0,-2.279,0,0,0.342
+cI8IquVEyVY,?PHP Problem? - Computerphile,Computerphile,Education,313234.0,195178.0,0.473,0,0,0.074
+SHMHCbSmW-A,The Secret Behind Chicago’s Most Famous Sandwich,Tasty,Howto & Style,60629.0,635899.0,-2.35,0,1,0.826
+k4JNFtntViY,Amazon built the Trojan Horse for your smart home | The Vergecast,The Verge,Science & Technology,38380.0,263318.0,-1.926,0,0,0.331
+8RPK5KwYhgA,What if you didn’t brush your teeth for a year? - Justin Merritt,TED-Ed,Education,1361325.0,647544.0,0.743,0,0,0.367
+BDi_QYhuxIw,The touchscreen MacBook Apple said it wouldn't make | The Vergecast,The Verge,Science & Technology,41294.0,269916.0,-1.877,0,0,0.345
+NDgS__J1U-M,"The Private Key Mistake! (TLS Key set to ""4"") - Computerphile",Computerphile,Education,259056.0,144477.0,0.584,0,0,0.069
+aOHO7o9ZjlM,The delightfully messy state of Apple gadgets | The Vergecast,The Verge,Science & Technology,64853.0,506358.0,-2.055,0,1,0.568
+ad9ZJOM905k,Can The Cat in the Hat Cast Snack Silently?,Tasty,Howto & Style,79306.0,1209825.0,-2.725,0,1,0.907
+vCAD3W43lIk,"Who's Richer, Mario or Sonic? - Numberphile",Numberphile,Science & Technology,180759.0,663959.0,-1.301,0,0,0.465
+Lz-QkCnw6WQ,S13 E28: Midterm Elections & The $100 Bill: 11/1/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1163678.0,197101.0,1.776,0,0,0.103
+Np7_mlvXFcA,Midterms 2026: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,8556913.0,313857.0,3.306,1,0,0.18
+bqDCkYaOtGA,Cloud gaming works — but it's not winning,The Verge,Science & Technology,29666.0,334242.0,-2.422,0,0,0.491
+XBEDxbEj6aQ,Building predictive models of the human brain,Stanford,Education,25828.0,71991.0,-1.025,0,0,0.038
+8EtdC9Bjubk,Can you solve the Billy Bonka riddle? - Edwin F. Meyer,TED-Ed,Education,1087347.0,556800.0,0.669,0,0,0.372
+BTcOx_x9BNk,Will data centers rock the vote? | The Vergecast,The Verge,Science & Technology,24175.0,286792.0,-2.473,0,0,0.355
+BnpF5RRyh-E,Scenes from Democracy Day,Stanford,Education,6752.0,100007.0,-2.695,0,0,0.057
+Yg2t5w8vj5Q,I Tested the Most Downloaded 3D Printed Tech!,Mrwhosetheboss,Science & Technology,8342003.0,1765270.0,1.553,1,1,0.697
+eU70nW6yyd4,Why Rian Johnson made a photo app | The Vergecast,The Verge,Science & Technology,75245.0,373808.0,-1.603,0,0,0.544
+BmBw827GgFA,Mutex Explained - Computerphile,Computerphile,Education,188051.0,180570.0,0.041,0,0,0.142
+1CoSp21Q7Pw,An attack harming water is an attack on children | Water under Fire | UNICEF,UNICEF,Nonprofits & Activism,798.0,20972.0,-3.268,0,0,0.005
+bw5tzcoEG88,How to effectively use visuals in your presentation,TED-Ed,Education,196620.0,778279.0,-1.376,0,1,0.633
+Fy35PZpI_jA,"Can Indiana Make America’s Best Fall Dessert? | My State, My Plate",Tasty,Howto & Style,36671.0,518679.0,-2.649,0,1,0.772
+CAYWoVi0rkw,BookTok is the antidote to doomscrolling | The Vergecast,The Verge,Science & Technology,30807.0,305164.0,-2.293,0,0,0.499
+-U4thshDTL8,Big Tech lost big in the 2026 election | The Vergecast,The Verge,Science & Technology,73771.0,504758.0,-1.923,0,1,0.74
+61S764A-TKo,Apply to Become A NASA Astronaut,NASA,Science & Technology,461914.0,762187.0,-0.501,0,1,0.743
+3r5aoFrXNRY,How To Make The Best Chili (Award Winning),Tasty,Howto & Style,579856.0,1112220.0,-0.651,0,1,0.949
+hQsM8aYR5mw,NASA Expands Lunar Delivery Network to Support Moon Base Development,NASA,Science & Technology,70594.0,437904.0,-1.825,0,1,0.578
+UlW28SlFO8k,S13 E29: Midterm Results & Pete Hegseth: 11/8/26: Last Week Tonight with John Oliver,LastWeekTonight,Entertainment,1783922.0,193856.0,2.219,0,0,0.132
+LO5iHyYa0XM,Pete Hegseth: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,10732569.0,317338.0,3.521,1,0,0.184
+HVLUtJWlcJY,I Tested 42 Years of Phones. Everyone Was Wrong.,Mrwhosetheboss,Science & Technology,10798626.0,1297886.0,2.119,1,1,0.822
+p2AAz24AzU4,Terence Tao's Math(s) Essentials - Numberphile,Numberphile,Science & Technology,184307.0,293991.0,-0.467,0,0,0.313
+JMHeJUsxCgs,El Niño and the Climate Crisis - Vanessa Nakate | UNICEF,UNICEF,Nonprofits & Activism,1104.0,23545.0,-3.059,0,0,0.006
+afoJu8f9GMA,Torrenters are building epic media collections | The Vergecast,The Verge,Science & Technology,88735.0,189168.0,-0.757,0,0,0.385
+eXrd5sNdacA,MAX POWER: Highlights from NASA’s First-Ever Tech Expo and Air Show,NASA,Science & Technology,87559.0,257151.0,-1.077,0,0,0.342
+nBVuemyrMgE,Is salt the most important ingredient in history? - Carolyn Beans,TED-Ed,Education,607534.0,404023.0,0.408,0,0,0.387
+Bnbw0JOU6RA,It only takes a prick to pop a bubble | The Vergecast,The Verge,Science & Technology,51735.0,248249.0,-1.568,0,0,0.518
+EHpozFmmRos,Why Apple and Amazon can't stop launching stuff | The Vergecast,The Verge,Science & Technology,38186.0,201668.0,-1.664,0,0,0.452
+20fBrOG2XGo,Apple HomeView review: late but great,The Verge,Science & Technology,345809.0,300583.0,0.14,0,1,0.596
+LxVW3b8jVdE,A Two-Button Calculator That Does Everything - Numberphile,Numberphile,Science & Technology,980596.0,344077.0,1.047,0,0,0.395
+BHOw09O3ZsI,Atomic Operations - Computerphile,Computerphile,Education,100735.0,155266.0,-0.433,0,0,0.151
+aDblEBU41nA,Why is pepper such a popular spice? - Carolyn Beans,TED-Ed,Education,540709.0,602928.0,-0.109,0,1,0.582
+kVMp5m7-d_o,"Jensen Huang resigns, and our HomeView review | The Vergecast",The Verge,Science & Technology,60000.0,272611.0,-1.514,0,1,0.578
+-T20x_f6oYo,Sneaky Snacks with Lucy Hale and Ian Harding,Tasty,Howto & Style,121146.0,756188.0,-1.831,0,1,0.945
+niuBe7Ijc1w,What's really at stake in the Jensen Huang saga | The Vergecast,The Verge,Science & Technology,67877.0,351309.0,-1.644,0,1,0.703
+4dDmizXL3Tk,Lecture 12 on Topic 9: Glass Strengthening,MIT OpenCourseWare,Education,224.0,517355.0,-7.74,0,1,0.583
+P4enwc6j070,Lecture 21 on Topic 14: Optical Fibers and Waveguides,MIT OpenCourseWare,Education,552.0,429653.0,-6.655,0,0,0.514
+L1ZXvrjcYTs,Lecture 11 on Topics 8 and 9: Mechanical Properties; Glass Strengthening,MIT OpenCourseWare,Education,455.0,308947.0,-6.518,0,0,0.396
+P1rIQBsZK90,Lecture 18 on Topic 13: Optical Properties,MIT OpenCourseWare,Education,589.0,512745.0,-6.767,0,1,0.58
+zjUmTmY0aYA,Lecture 13 on Topic 9: Glass Strengthening,MIT OpenCourseWare,Education,443.0,519152.0,-7.064,0,1,0.589
+5ZgnEiA4oj0,Lecture 24 on Topic 16: Biomineralization,MIT OpenCourseWare,Education,1527.0,530772.0,-5.85,0,1,0.604
+17hvcCboukw,Lecture 22 on Topic 15: Characterizing the Amorphous State,MIT OpenCourseWare,Education,533.0,388332.0,-6.589,0,0,0.48
+wiLU4MMAS04,Lecture 7 on Topic 6: Glass Shaping,MIT OpenCourseWare,Education,527.0,586530.0,-7.013,0,1,0.624
+nrVaAz9KCms,Lecture 16 on Topic 11: Electrical and Transport Properties,MIT OpenCourseWare,Education,796.0,384067.0,-6.178,0,0,0.479
+5cwOeOKrA4A,Lecture 17 on Topic 12: Amorphous Silicon Macroelectronics,MIT OpenCourseWare,Education,638.0,391518.0,-6.418,0,0,0.483
+VIZJyt0eeBA,Lecture 9: MIT Glass Lab Tour,MIT OpenCourseWare,Education,849.0,576719.0,-6.52,0,0,0.559
+ApjChL4yFZs,Lecture 1 on Topic 1: Fundamentals of the Amorphous State,MIT OpenCourseWare,Education,49246.0,388438.0,-2.065,0,0,0.486
+6q0qeDNrz6g,Lecture 23 on Topic 15: Characterizing the Amorphous State,MIT OpenCourseWare,Education,2986.0,396665.0,-4.889,0,0,0.489
+FnNwGxlrt3U,Lecture 2 on Topic 2: Classes of Amorphous Materials,MIT OpenCourseWare,Education,3227.0,441809.0,-4.919,0,0,0.527
+08v3PPgmL0E,Lecture 10 on Topic 8: Mechanical Properties,MIT OpenCourseWare,Education,1961.0,516047.0,-5.572,0,1,0.586
+MUn9aT8lOXA,Lecture 6 on Topic 6: Glass Shaping,MIT OpenCourseWare,Education,3885.0,593337.0,-5.028,0,1,0.629
+8hiGWBQ94WU,Lecture 5 on Topic 5: Viscosity of Glass,MIT OpenCourseWare,Education,11480.0,550606.0,-3.87,0,1,0.609
+PaZpdxYF4nY,We Combined Two Thanksgiving Classics Into One Pie,Tasty,Howto & Style,39390.0,564476.0,-2.662,0,1,0.919
+D4SpBoSMHfg,What is engineering? | Middle school science | Khan Academy,Khan Academy,Education,3821.0,214935.0,-4.03,0,0,0.325
+_orLqxQU3uQ,The Best Pumpkin Desserts You'll Ever Make,Tasty,Howto & Style,54198.0,935442.0,-2.848,0,1,0.963
+GC0dAsRl0ao,Sean Duffy: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,5247748.0,403837.0,2.565,1,0,0.295
+HnPpUPzrdBI,The engineering design process | Middle school science | Khan Academy,Khan Academy,Education,2411.0,214021.0,-4.486,0,0,0.46
+EPCJ4i3bmBY,"S13 E30: The FAA, Alligator Alcatraz & Season Finale: 11/15/26: Last Week Tonight with John Oliver",LastWeekTonight,Entertainment,1431771.0,137864.0,2.34,0,0,0.109
+dtKt6BiTfFk,Alligator Alcatraz: Last Week Tonight with John Oliver (HBO),LastWeekTonight,Entertainment,4676182.0,233409.0,2.997,1,0,0.167
+HkJmcsrr-Kc,"Young people take on AI: Keep, change or delete? | UNICEF",UNICEF,Nonprofits & Activism,3196901.0,19082.0,5.121,1,0,0.005
+XBikQzWMwdA,The e-readers readers love | The Vergecast,The Verge,Science & Technology,63648.0,227966.0,-1.276,0,1,0.61
+K8DG7LUTbaM,Who Can Be a NASA Astronaut? Myth or Fact,NASA,Science & Technology,92216.0,280145.0,-1.111,0,0,0.489
+9Qo00842-xQ,"Using Euler’s method, AP Calculus BC 2021 5b | AP®︎/College Calculus BC | Khan Academy",Khan Academy,Education,3699.0,84428.0,-3.128,0,0,0.18
+8fL8mtBcHfI,Evaluating a definite integral with partial fractions | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,5666.0,79033.0,-2.635,0,0,0.154
+1MVPh67NhYs,Evaluating a definite integral of an unbounded function | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,4832.0,67111.0,-2.631,0,0,0.121
+TDzKqkv0gKM,Working an example  Euler’s Method using a table | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,6557.0,71862.0,-2.394,0,0,0.127
+u7lBCzbtzq8,Evaluating an improper integral AP Calculus BC FRQ 2019 5c | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,3901.0,73094.0,-2.93,0,0,0.173
+72yjDxuOcYQ,Using u-substitution - inverse trig function | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,3981.0,79788.0,-2.998,0,0,0.165
+SJLm2Rxb8k8,Evaluating an improper integral AP Calc BC  FRQ 2023 5b | AP®︎/College Calculus BC | Khan Academy,Khan Academy,Education,6839.0,72683.0,-2.363,0,0,0.167
+awjlMCCdqXw,The Dark Side of China’s Perfect Cars,Mrwhosetheboss,Science & Technology,24710128.0,1119953.0,3.094,1,1,0.759
+NRUl823i-Ao,Defining an engineering problem | Middle school science | Khan Academy,Khan Academy,Education,1026.0,123993.0,-4.794,0,0,0.309
+dkocGur84i8,The three words that power every device you own - Lane Gunderman,TED-Ed,Education,288670.0,377102.0,-0.267,0,1,0.615
+HR4_ABip0qM,The impossible process of making a computer chip | The Vergecast,The Verge,Science & Technology,27153.0,173951.0,-1.857,0,0,0.554
+aodQae0bVt0,GTA VI is the love story of our times | The Vergecast,The Verge,Science & Technology,61834.0,211390.0,-1.229,0,1,0.628
+BLaDOuS0IdQ,Breakfast In Bed With Eric Nam,Tasty,Howto & Style,43657.0,733498.0,-2.821,0,1,0.964
+nNTmSqnGaAI,Fall harvesting at Stanford's educational farm,Stanford,Education,5960.0,57917.0,-2.274,0,0,0.055
+A1hXtdoZ_-8,Identifying interpolation and extrapolation | AP Statistics | Khan Academy,Khan Academy,Education,2037.0,98110.0,-3.874,0,0,0.282
+yT8AnJQ3btM,Estimating binomial probability from simulations | AP Statistics | Khan Academy,Khan Academy,Education,2342.0,80428.0,-3.536,0,0,0.222
+vTSAvkRIZso,Using a linear regression model | AP Statistics | Khan Academy,Khan Academy,Education,1825.0,107418.0,-4.075,0,0,0.301
+aO_v18N23Ew,Justifying a claim based on the confidence interval for the difference between two proportions,Khan Academy,Education,1299.0,62364.0,-3.871,0,0,0.179
+6ay5WEkNusU,Justifying a claim based on a confidence interval for a population proportion,Khan Academy,Education,2539.0,85683.0,-3.518,0,0,0.262
+7kmfFNHak70,Justifying a claim based on a confidence interval for a population mean,Khan Academy,Education,1359.0,93339.0,-4.229,0,0,0.289
+Voyi0ooIZ5w,Probability of complements | AP Statistics | Khan Academy,Khan Academy,Education,1387.0,107607.0,-4.351,0,0,0.295
+kFQbz398kII,Justifying a claim based on a confidence interval for the difference between two means,Khan Academy,Education,1865.0,71447.0,-3.645,0,0,0.213
+-xg3fpegwEo,Understanding the components of an investigative question | AP Statistics | Khan Academy,Khan Academy,Education,2117.0,69694.0,-3.494,0,0,0.191
+PUuX3xjIgas,Marginal relative frequency | AP Statistics | Khan Academy,Khan Academy,Education,1851.0,107772.0,-4.064,0,0,0.299
+YLVuW5U5_1k,Probability as long run relative frequency | AP Statistics | Khan Academy,Khan Academy,Education,1683.0,99684.0,-4.081,0,0,0.286
+93UK_DNxZbA,Joint relative frequency | AP Statistics | Khan Academy,Khan Academy,Education,3136.0,117507.0,-3.623,0,0,0.327
+y9gDOv79thc,Conditional relative frequency | AP Statistics | Khan Academy,Khan Academy,Education,2619.0,96967.0,-3.611,0,0,0.265
+OnnWywg0q3Y,Classifying discrete and continuous variables | AP Statistics | Khan Academy,Khan Academy,Education,7104.0,92637.0,-2.568,0,0,0.265
+ZU7lZAaNgVA,Sampling with and without replacement | AP Statistics | Khan Academy,Khan Academy,Education,3926.0,99981.0,-3.237,0,0,0.285
+apc8jmzOqzE,Identifying a census | AP Statistics | Khan Academy,Khan Academy,Education,4002.0,131035.0,-3.488,0,0,0.359
+xQSTwehQdCc,Creating a relative frequency table for one categorical variable | AP Statistics | Khan Academy,Khan Academy,Education,13119.0,55985.0,-1.451,0,0,0.144
+NrF4mkTmuTU,Why GTA 6 is a Bigger Deal Than You Think,Mrwhosetheboss,Science & Technology,14680068.0,1744589.0,2.13,1,1,0.917
+4p5iI_a1HTs,The gaming business after GTA VI | The Vergecast,The Verge,Science & Technology,33808.0,260507.0,-2.042,0,1,0.714
+fqL9dt6QHWg,5 of the most dangerous scientific discoveries - Shannon Odell,TED-Ed,Education,529626.0,465735.0,0.129,0,1,0.797
+BjsOyW1Frd8,Explain Your Thinking - Khan Academy Interim Assessments,Khan Academy,Education,9401.0,148483.0,-2.76,0,0,0.419
+SchYEhyfdT8,Is It Vegan? Neighborhood Cookout,Tasty,Howto & Style,31043.0,628167.0,-3.007,0,1,0.958
+B6RMk8mLs_8,The week everything fell apart | The Vergecast,The Verge,Science & Technology,58842.0,398704.0,-1.913,0,1,0.862
+RHamb6fs1CQ,Testing an engineering design | Middle school science | Khan Academy,Khan Academy,Education,3761.0,159239.0,-3.745,0,0,0.505
+ZCu5KGpCl68,The Yang-Mills Problem (news) - Numberphile,Numberphile,Science & Technology,454440.0,445066.0,0.021,0,1,0.608
+sMZMpsHeFKc,The Riemann Hypothesis Falls (reaction) - Numberphile,Numberphile,Science & Technology,1554088.0,334316.0,1.537,0,0,0.523
+Cx83nvvRpdg,80 years of UNICEF and progress for children I UNICEF,UNICEF,Nonprofits & Activism,1727883.0,38336.0,3.808,0,0,0.031
+6Zw9mTpeX_U,A Kid Picked the Groceries — Can Two Chefs Make the Ultimate Fall Feast?,Tasty,Howto & Style,69245.0,478152.0,-1.932,0,1,0.945
+J5xUnREwFhw,New Weather Balloons Are MINDBLOWING - Smarter Every Day 318,SmarterEveryDay,Science & Technology,1423084.0,612977.0,0.842,0,1,0.725
+4t1P7ED10OE,Mike Schur has five minutes to get your attention | The Vergecast,The Verge,Science & Technology,19323.0,109581.0,-1.735,0,1,0.624
+224QFgY9PTM,The Europa Concept (Official NASA+ Trailer),NASA,Science & Technology,1526958.0,226616.0,1.908,1,1,0.756
+PjGlt3y-Nco,How did they crack the Riemann Hypothesis? - Numberphile,Numberphile,Science & Technology,2107220.0,223710.0,2.243,1,0,0.341
+TQUqnOtUC_M,2026 Thanksgiving Message from the International Space Station,NASA,Science & Technology,76665.0,180067.0,-0.854,0,1,0.788
+wU9e9Mq9JIs,Lifelong Learning at Stanford,Stanford,Education,50330.0,63311.0,-0.229,0,0,0.077
+1IVlILdETAw,What happens if you accidentally eat moldy food? - Josephine Wee,TED-Ed,Education,3286356.0,249909.0,2.576,1,1,0.678
+4nFA4zntF7I,Java4Shell Exploit - Computerphile,Computerphile,Education,127660.0,124159.0,0.028,0,0,0.256
+3wai0RyIFTk,Jensen Huang is Donald Trump’s Special Boy | The Vergecast,The Verge,Science & Technology,40807.0,127604.0,-1.14,0,1,0.7
+SyLzrF7LeUY,The iPhone Duo’s Bizarre Comeback,Mrwhosetheboss,Science & Technology,6920617.0,1169249.0,1.778,1,1,0.885
+Dhc46v0rZfQ,Big Tech is ready to spend even bigger to win in 2028 | The Vergecast,The Verge,Science & Technology,29385.0,103908.0,-1.263,0,1,0.785
+ViT2FOEr6EI,This Object Defies Common Sense - Numberphile,Numberphile,Science & Technology,478166.0,282800.0,0.525,0,0,0.52
+RQ5LAvNKGrE,I Cheated Until The Theme Park Banned Me,Airrack,Entertainment,8416904.0,385253.0,3.084,1,1,0.906
+FMJrEzK1wz4,"""No-one was close to solving The Riemann Hypothesis"" - Numberphile",Numberphile,Science & Technology,2708393.0,256201.0,2.358,1,0,0.558
+bwo9UzITi9E,How to Cut a New Window Opening | This Old House,This Old House,Howto & Style,60965.0,118420.0,-0.664,0,1,0.599
+_T0pWLyiAiw,Making Way for a Basement Window | This Old House,This Old House,Howto & Style,54673.0,98341.0,-0.587,0,0,0.553
+wrlttWvWdnQ,Why PEX Won Over Copper | This Old House,This Old House,Howto & Style,317508.0,134902.0,0.856,0,1,0.647
+pPIfPh8VCcI,What next for the Millennium Prizes? - Numberphile,Numberphile,Science & Technology,390021.0,193958.0,0.699,0,0,0.445
+FLadXppbuE0,Lecture 15 on Topic 10: Metallic Glass,MIT OpenCourseWare,Education,7314.0,260510.0,-3.573,0,1,0.613
+KNDKF4GrrOA,Holidays | Ask This Old House | Ask 25 Best of,This Old House,Howto & Style,17564.0,55561.0,-1.152,0,0,0.428
+1rQEGKjcVEM,Bank Encryption is Not Broken! - Computerphile,Computerphile,Education,1405144.0,70550.0,2.992,1,0,0.124
+zAbR4w3I6ag,"This Old House | Camelbacks, Bargeboard, Toxic Mold (S29 E18) FULL EPISODE",This Old House,Howto & Style,33144.0,75374.0,-0.822,0,0,0.503
+9naVpTa_1yM,Replicating Antique Corbels | This Old House,This Old House,Howto & Style,47254.0,75950.0,-0.475,0,1,0.576
+2xupbb_ULxg,Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile,Computerphile,Education,698458.0,52996.0,2.579,0,0,0.111
+Kz0VhFUKW7o,"ASK This Old House | R-Value, Overflow (S14 E18) FULL EPISODE",This Old House,Howto & Style,33397.0,93649.0,-1.031,0,1,0.633
+qzK2hSTWCZU,The BEST Phone of 2026.,Mrwhosetheboss,Science & Technology,4501613.0,924405.0,1.583,1,1,0.927
+hCEGTN7l3EE,Victorian Colors | This Old House,This Old House,Howto & Style,20053.0,103035.0,-1.637,0,1,0.736
+Iv293b0fy_o,Gaps Between Gaps - Numberphile,Numberphile,Science & Technology,489757.0,431238.0,0.127,0,1,0.873
+zPUwkAwQVzw,Deadliest Catch Meets TOH | This Old House,This Old House,Howto & Style,51598.0,93033.0,-0.589,0,1,0.705
+zPxhRSTuTy8,This Week in Unnecessary Censorship,Jimmy Kimmel Live,Comedy,177767.0,428967.0,-0.881,0,1,0.67
+JsV3wwteiDM,Door Jamb Facelift | This Old House,This Old House,Howto & Style,74615.0,128499.0,-0.544,0,1,0.848
+i72lkamIsWA,1872 Arlington Stick-Style | This Old House,This Old House,Howto & Style,27298.0,56214.0,-0.722,0,1,0.708
+kiK_3lWTHtM,"Trump Defends Racist John Wayne, Dodges Epstein File Release & Larry David Meets the Chanucorn!",Jimmy Kimmel Live,Comedy,3581953.0,142351.0,3.225,1,0,0.27
+yRxUryJ7msI,"Lamorne Morris on Bet with LA Lakers Star Austin Reaves, His Problem with Santa & Playing Garfield",Jimmy Kimmel Live,Comedy,93982.0,116949.0,-0.219,0,0,0.29
+N6TKZZDhRwo,"Mark Wahlberg on Matt Damon Turning Down Ted, Fans Quoting His Movies & Friendship with Larry David",Jimmy Kimmel Live,Comedy,721853.0,123378.0,1.767,1,0,0.307
+OURyWqHb5M4,A Viewer Saved My Life - Numberphile,Numberphile,Science & Technology,2934146.0,172061.0,2.836,1,1,0.737
+JM_krHAhre4,"This Old House | French Quarter, Shotgun Colors (S29 E19) FULL EPISODE",This Old House,Howto & Style,40044.0,58315.0,-0.376,0,1,0.676
+0MEi2Bopnx8,"Trump’s Desperate to Put His Name on Kennedy Center, New Trump Tower in Vietnam & RFK's Measles Mess",Jimmy Kimmel Live,Comedy,3474768.0,139466.0,3.215,1,0,0.392
+eLA0pqMGGSM,"Lily-Rose Depp on Hating Cheese, Being From America and France & New Movie Werwulf",Jimmy Kimmel Live,Comedy,859715.0,152991.0,1.726,1,0,0.441
+KoVDWBqWBFA,T.I. – Let ‘Em Know,Jimmy Kimmel Live,Comedy,217408.0,397692.0,-0.604,0,1,0.692
+L80qz4TprwI,"Jesse Eisenberg on Golden Globe Noms, Competing Against Taylor Swift & Disliking the Holidays",Jimmy Kimmel Live,Comedy,359338.0,141675.0,0.931,0,0,0.42
+Q-vcYjBlAR0,Should Levent Alpöge win the Fields Medal? - Numberphile,Numberphile,Science & Technology,308053.0,112599.0,1.006,0,1,0.585
+_WH3PyV39cs,Italianate Style | This Old House,This Old House,Howto & Style,20789.0,67573.0,-1.179,0,1,0.797
+FckRJLqJgho,"Trump Details Missing from Epstein Files, He Bullies the Fed & Jimmy Kimmel Adopts a Highway",Jimmy Kimmel Live,Comedy,3970760.0,164366.0,3.185,1,0,0.546
+t2f2kw2-vQg,Phoebe Bridgers with Punch Brothers – Kill Me,Jimmy Kimmel Live,Comedy,470491.0,268668.0,0.56,1,1,0.721
+KS3VsjfHPDg,David Letterman Takes Over,Jimmy Kimmel Live,Comedy,2823967.0,637654.0,1.488,1,1,0.903
+QGIY1frbVik,Why the Internet is Dying.,Mrwhosetheboss,Science & Technology,9419459.0,962905.0,2.281,1,1,0.985
+NBwgvRT9m5s,"Երկու հանրաքվե՝ մեկ օրում. զիջո՞ւմ, թե հնա՞րք",CIVILNET,News & Politics,3205.0,10165.0,-1.154,0,0,0.038
+Ou4vKuUhSuU,How an international organization supports human rights locally,CIVILNET,News & Politics,572.0,9027.0,-2.757,0,0,0.034
+CTKZwUpn1ws,What the Trump-Aliyev deal means for Armenia,CIVILNET,News & Politics,9288.0,10148.0,-0.089,0,0,0.033
+5FQ0X7HNbXA,Armenia’s negotiator slams Baku for ‘Western Azerbaijan’ narrative,CIVILNET,News & Politics,3347.0,5422.0,-0.482,0,0,0.014
+Id6T3Bv5BKc,Microsoft's ASP.net vulnerability: NemesIIS - Computerphile,Computerphile,Education,334563.0,36130.0,2.226,0,0,0.243
+ghIdSSpPAOE,"ASK This Old House | Hardwood Floor, Garden (S14 E19) FULL EPISODE",This Old House,Howto & Style,28110.0,59351.0,-0.747,0,1,0.791
+4gQkXameTNQ,"Trump to Hire Foreign Workers, Gets Pretend Special Agent Award & Right Wing Outrage Over Frosty!",Jimmy Kimmel Live,Comedy,3391690.0,148326.0,3.13,1,0,0.485
+xOaGMFT2TAM,Aaron Taylor-Johnson on Filming Naked in the Cold for Werwulf & Family Gingerbread Competition,Jimmy Kimmel Live,Comedy,268230.0,127952.0,0.74,0,0,0.556
+aS24M5Ll5cs,Jimmy Kimmel’s Holiday Gift Exchange with Guillermo & Lou - Sponsored by Wendy’s,Jimmy Kimmel Live,Comedy,439089.0,120005.0,1.297,1,0,0.52
+aEihqoikJZ0,"Anthony Mackie on Traveling with Avengers Cast, Taking His Kids to Premiere & Crazy Night in Vegas",Jimmy Kimmel Live,Comedy,744810.0,141027.0,1.664,1,1,0.594
+TRh5JsmMVLU,"Իրանը գոհ չէ Կովկասում իրավիճակից, բայց փորձում է պրագմատիկ լինել․ Ալեն Շադունց",CIVILNET,News & Politics,2529.0,7269.0,-1.056,0,0,0.033
+gAYwgqrIwHM,Ալիևը Օվալաձև աշխատասենյակում. շողոքորթություն՝ գործարքների դիմաց,CIVILNET,News & Politics,2049.0,6668.0,-1.18,0,0,0.029
+dES0In5heeY,"Չզարմանաք, եթե ողջ ընդդիմությունը կողմ քվեարկի սահմանադրական հանրաքվեին. Աղաջանյան",CIVILNET,News & Politics,4769.0,8271.0,-0.55,0,0,0.035
+pv1YZ3S4-mM,Граница без анклавов: как Армения и Азербайджан будут менять сёла,CIVILNET,News & Politics,12324.0,6363.0,0.661,0,0,0.026
+jS5neAx9Y9o,"Բաքուն դժգոհ է ԵՄ-ից, Մոսկվայից և Թեհրանից",CIVILNET,News & Politics,973.0,8711.0,-2.191,0,0,0.037
+WIzoXt2594Y,Senior Russian diplomat criticizes TRIPP,CIVILNET,News & Politics,2174.0,8170.0,-1.324,0,0,0.03
+xMub66_yN9s,Powerful message to children and young people by TOMORROW X TOGETHER at UNICEF’s 80th | UNICEF,UNICEF,Nonprofits & Activism,5069.0,5648.0,-0.108,0,0,0.026
+wJzagPa68nM,Lead and Oakum Joints | This Old House,This Old House,Howto & Style,105256.0,64179.0,0.495,0,1,0.874
+1l9xTucDhZ8,КГБ-шник в Белом доме? Что сделка Трампа и Алиева означает для Армении,CIVILNET,News & Politics,11549.0,6755.0,0.536,0,0,0.028
+kcY0r5Un0Gw,"Inside Armenia’s solar power boom, as AI refocuses attention on energy grid: THIS WEEK IN BUSINESS",CIVILNET,News & Politics,2592.0,3143.0,-0.193,0,0,0.009
+A4VNhKa4VuA,Sofia Carson's speech at UNICEF's 80th anniversary | UNICEF,UNICEF,Nonprofits & Activism,805.0,14416.0,-2.884,0,0,0.187
+VYvl7wMqfzs,Patching Veneer Floors | This Old House,This Old House,Howto & Style,42645.0,61842.0,-0.372,0,1,0.916
+ZRuDcKOmp90,Tom Hiddleston marks UNICEF's 80th anniversary at the United Nations | UNICEF,UNICEF,Nonprofits & Activism,806.0,10564.0,-2.572,0,0,0.237
+ynqbSnMxnq8,Where To Use Radiant Heat | This Old House,This Old House,Howto & Style,32518.0,46973.0,-0.368,0,1,0.927
+nfa29tjcqAU,Սփիւռքահայ դպրոցի կոչումը. «Ճակատաբաց»՝ Ֆերահեան վարժարանի տնօրէնուհի Սօսի Շանլեանին հետ,CIVILNET,News & Politics,808.0,4161.0,-1.638,0,0,0.029
+mlXabti2-CA,Բացառում եմ «Արարատցեմենտի» վերադարձը Ծառուկյանին. գործարանի կառավարիչ,CIVILNET,News & Politics,4922.0,4733.0,0.039,0,0,0.04
+0Ux0pxPfGGU,'They exorcised demons!' - Michael Irvin credits the Bengals for win over Chiefs 👏 | First Take,ESPN,Sports,146359.0,39472.0,1.31,1,0,0.421
+GMzSKfV1A9o,Expectations for the John Cena Classic 🍿 | First Take,ESPN,Sports,36965.0,59390.0,-0.474,0,1,0.639
+O18gXzQjYzg,New survey reveals Armenians skeptical toward TRIPP,CIVILNET,News & Politics,2645.0,3806.0,-0.364,0,0,0.03
+5oat4I7pTEc,How Penn State UPSET Nebraska to advance to the NCAA volleyball Final Four 🏐 | Vibe Check,ESPN,Sports,10112.0,37471.0,-1.31,0,0,0.448
+ExSF4FB0DUA,Dan Orlovsky gives Shedeur Sanders an 🅰️+ on development with the Browns 👏 | The Pat McAfee Show,ESPN,Sports,70376.0,44470.0,0.459,0,0,0.547
+IaDgD_3WCGU,"US space, energy and patent agencies hit by new AI hacks, data shows",Reuters,News & Politics,31226.0,11510.0,0.998,0,0,0.117
+yq_WgikabrY,MAGICIAN! 🪄 CHESS MASTER! ♟️ How Josh Allen fueled the Bills' comeback | Big Day with Peter Schrager,ESPN,Sports,32904.0,31463.0,0.045,0,0,0.256
+7D29bIQ-I1E,Good Bills or bad Packers? 🤔 Biggest takeaways from Buffalo’s comeback win on SNF | NFL Live,ESPN,Sports,57182.0,37842.0,0.413,0,0,0.394
+YYs7NIwN7vM,Indiana Fever FIRE head coach Stephanie White 😳 + 2027 WNBA schedule release 🗓️ | NBA Today,ESPN,Sports,84840.0,41757.0,0.709,0,0,0.55
+BZqmypIHpZs,"G20 opens, Israel launches October 7 inquiry, AI hacks hit US agencies | Reuters World News",Reuters,News & Politics,34407.0,14638.0,0.855,0,0,0.209
+G7h47KYPfBU,Introducing Edgar Hansen | This Old House,This Old House,Howto & Style,16629.0,35848.0,-0.768,0,1,0.897
+bWE3fAuUu08,Mike McCarthy greets Pat McAfee ahead of the Steelers MNF game 👀 | Monday Night Countdown,ESPN,Sports,58789.0,31927.0,0.61,0,0,0.394
+3LD4QUEJn1A,Jaguars fan tries to make the Super Catch to win Super Bowl LXI tickets | Monday Night Countdown,ESPN,Sports,21454.0,35745.0,-0.51,0,0,0.466
+Bm8f3G_8blY,Steelers recover ball from Trevor Lawrence’s backwards pass | NFL on ESPN,ESPN,Sports,95524.0,39320.0,0.888,1,0,0.473
+_DQ9P8HxX0I,J.K. Dobbins scores his 1st TD with the Jaguars | NFL on ESPN,ESPN,Sports,27230.0,45901.0,-0.522,0,1,0.561
+L8VNNq-mvUA,Travis Hunter picks off Mason Rudolph in the fourth quarter | NFL on ESPN,ESPN,Sports,303412.0,38779.0,2.057,1,0,0.463
+1UBumLORY8s,Compilation of the best and funniest from Week 14 with Peyton and Eli 😂 | ManningCast,ESPN,Sports,11915.0,62646.0,-1.66,0,1,0.755
+ihtoO5-UbWg,"Trump Forces World Leaders to Visit His Golf Course, Brags Nonstop & Marital Tension with Melania?",Jimmy Kimmel Live,Comedy,1688767.0,70446.0,3.177,1,0,0.504
+5DDWzN8270s,MNF Reaction 🏈 Jaguars shut down Steelers in the rain | SC with SVP,ESPN,Sports,32198.0,79413.0,-0.903,0,1,0.731
+bP39X2ieywc,The surprises financial markets may spring in 2027,Reuters,News & Politics,2384.0,34184.0,-2.663,0,0,0.52
+WSRYE9OjlDs,"US, India sign trade deal Trump says is worth $500 billion",Reuters,News & Politics,17934.0,14531.0,0.21,0,0,0.199
+TLRM6jpBLI4,Leaders demand end to Ukraine war at Trump's G20,Reuters,News & Politics,9949.0,15732.0,-0.458,0,0,0.208
+WrCshg2H3Y8,Chris Evans & Chris Hemsworth on Avengers: Doomsday & They Surprise a Family with a Holiday Photo!,Jimmy Kimmel Live,Comedy,644348.0,75447.0,2.145,1,0,0.532
+Fkb1EQhPdPU,Georgia Governor-Elect Keisha Lance Bottoms on Becoming First Black Female Governor in U.S. History,Jimmy Kimmel Live,Comedy,172138.0,69374.0,0.909,1,1,0.566
+qc1uIMUgSIE,GRAPHIC CONTENT: Video shows Oklahoma police repeatedly tasering 70-year-old woman,Reuters,News & Politics,7380.0,9384.0,-0.24,0,0,0.089
+LXjhDtUExXk,Գինեցանկ | Խմե․ նոր սկիզբ | WineList | Khme: A New Beginning,CIVILNET,News & Politics,225.0,5008.0,-3.098,0,0,0.038
+xa_dSD3OFq4,"French women say tear gas behind crippling, disrupted menstrual cycles",Reuters,News & Politics,1674.0,10629.0,-1.848,0,0,0.106
+oD5EjV3Gzks,"Trump hosts Xi, world leaders at Mar-a-Lago dinner during G20 summit",Reuters,News & Politics,13830.0,8024.0,0.544,0,0,0.08
+-_6BK_NQ2sg,"«Թուրքիայից ցեմենտը հասավ, բայց սահմանը մնաց փակ. սա հստակ քաղաքական քայլ է»",CIVILNET,News & Politics,1415.0,3764.0,-0.978,0,0,0.038
+DUuB8LY3d0Y,"Oracle earnings, Nvidia China chip sales and Trump-Xi G20 | Morning Bid",Reuters,News & Politics,3675.0,27877.0,-2.026,0,0,0.423
+T5_9cM3Xg30,European leaders condemn Putin over Ukraine war at G20 | Reuters World News,Reuters,News & Politics,30875.0,21321.0,0.37,0,0,0.331
+V3pDqYIzhCE,Positive Oracle earnings result does little to ease AI jitters,Reuters,News & Politics,1240.0,10744.0,-2.158,0,0,0.098
+dmFPhqA17K0,Market Talk: French debt 'an existential test' for the eurozone,Reuters,News & Politics,1595.0,13407.0,-2.128,0,0,0.139
+cqkiuR5fqDE,Tesla's assisted driving system wins EU-wide approval,Reuters,News & Politics,1826.0,12966.0,-1.96,0,0,0.128
+ETqxh-KZI_8,REACTION to Jaguars stifling Steelers on MNF 💥 Has Rudolph's reindeer magic run out? | Get Up,ESPN,Sports,45058.0,31463.0,0.359,0,0,0.293
+j0RItBElgXE,Nvidia suspends China deliveries of more AI chips: sources,Reuters,News & Politics,1070.0,13982.0,-2.569,0,0,0.142
+hGcK3gojumQ,Charlotte Flair reacts to John Cena Classic win & talks WWE Worlds Collide: Doomsday! | SportsCenter,ESPN,Sports,6039.0,25871.0,-1.455,0,0,0.246
+REWseZtX1x8,Is Shedeur Sanders NOT the Browns' QB of the future? + Cincinnati's run game the ANSWER!? | Get Up,ESPN,Sports,22161.0,27210.0,-0.205,0,0,0.179
+_Ph1KX7XePc,'IT MAKES ME SICK' ‼️ Stephen A. hopes his Steelers MISS THE PLAYOFFS after MNF loss 😮 | First Take,ESPN,Sports,33105.0,35680.0,-0.075,0,0,0.337
+YrHcqcqljFM,Could Georgia's political shift remake a Confederate monument?,Reuters,News & Politics,121.0,13493.0,-4.706,0,0,0.107
+bc3WFvFrgAM,Ghana lawmakers revive bill criminalizing LGBTQ 'promotion',Reuters,News & Politics,51.0,13421.0,-5.553,0,0,0.129
+Lj5bLiJ6g_E,Detainees freed under Venezuela amnesty reunite with families,Reuters,News & Politics,52.0,13018.0,-5.504,0,0,0.137
+zCWYa-79Ju0,Armenia attends G20 summit for the first time,CIVILNET,News & Politics,48.0,5236.0,-4.672,0,0,0.071
+LbUDGH-92U8,GRAPHIC CONTENT WARNING: Footage shows teen suspects leading up to fatal subway assault,Reuters,News & Politics,164.0,7524.0,-3.82,0,0,0.044
+Y4c701tjkdY,Diana 'revenge dress' sale caps record year for luxury auctions,Reuters,News & Politics,40.0,12818.0,-5.745,0,0,0.138
+2ed8dBensjM,Stephen's A-List of the top 5️⃣ NFL teams through Week 14 📝 | First Take,ESPN,Sports,3658.0,51201.0,-2.639,0,1,0.649
+un0xgtWl4ak,"Rece Davis joins to discuss CFP, Jeremiah Smith winning Heisman and more | The Pat McAfee Show",ESPN,Sports,86.0,54864.0,-6.447,0,1,0.616
