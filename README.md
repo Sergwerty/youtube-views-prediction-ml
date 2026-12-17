@@ -4,7 +4,11 @@
 
 An end-to-end machine learning project on YouTube data that I scraped myself. It covers data collection (web scraping without the official API), cleaning, exploratory data analysis, regression, classification, clustering and PCA.
 
-**Author:** Seryozha Hayrapetyan | **Repository:** [github.com/Sergwerty/youtube-views-prediction-ml](https://github.com/Sergwerty/youtube-views-prediction-ml) | **Course:** Algorithms and Programming Systems (Machine Learning), French University in Armenia (UFAR), 2026–2027 | **Data collected:** 30 November and 15 December 2026
+**Author:** Seryozha Hayrapetyan
+**Supervisor:** Varazdat Avetisyan
+**Repository:** [github.com/Sergwerty/youtube-views-prediction-ml](https://github.com/Sergwerty/youtube-views-prediction-ml) 
+**Course:** Algorithms and Programming Systems (Machine Learning), French University in Armenia (UFAR), 2026–2027 
+**Data collected:** 30 November and 15 December 2026
 
 ---
 
