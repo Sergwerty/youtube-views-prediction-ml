@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "functions": {
+    "webapp/backend/main.py": {
+      "excludeFiles": "{figures/**,*.ipynb,youtube_engagement_project.py,data/youtube_cleaned.csv,data/youtube_clusters.csv,data/youtube_raw_first_1200.csv,data/youtube_raw_extension_partial.csv,webapp/tests/**,webapp/frontend/src/**,webapp/frontend/public/**,**/__pycache__/**}"
+    }
+  }
+}

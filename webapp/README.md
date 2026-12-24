@@ -98,6 +98,15 @@ Interactive API docs: http://127.0.0.1:8000/docs
 
 ## Deploy
 
+### Vercel
+
+`pyproject.toml` and `vercel.json` in the project folder tell Vercel how to run the site, so nothing has to be configured by hand:
+on [vercel.com/new](https://vercel.com/new) import the GitHub repository, keep every setting as it is and press **Deploy**.
+Vercel then redeploys the site after every push to `main`. The first visit after a quiet period can take several seconds,
+because the server has to load the models again. When a version changes in `webapp/requirements.txt`, change it in `pyproject.toml` too.
+
+### Docker
+
 The `Dockerfile` in the project folder builds the frontend and runs the API in one image:
 
 ```bash

@@ -1,0 +1,16 @@
+# Vercel reads this file to host the website (webapp/). The notebook uses requirements.txt instead.
+[project]
+name = "youtube-views-predictor"
+version = "2.0.0"
+requires-python = ">=3.13,<3.14"
+# same versions as webapp/requirements.txt (uvicorn is not needed: Vercel runs the app itself)
+dependencies = [
+    "fastapi==0.168.1",
+    "pandas==3.1.2",
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "joblib==1.6.0",
+]
+
+[tool.vercel]
+entrypoint = "webapp.backend.main:app"

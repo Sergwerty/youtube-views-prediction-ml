@@ -16,3 +16,4 @@ data/youtube_raw_extension_partial.csv
 # Website
 webapp/frontend/node_modules/
 .pytest_cache/
+.vercel/
