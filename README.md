@@ -7,6 +7,7 @@ An end-to-end machine learning project on YouTube data that I scraped myself. It
 **Author:** Seryozha Hayrapetyan
 **Supervisor:** Varazdat Avetisyan
 **Repository:** [github.com/Sergwerty/youtube-views-prediction-ml](https://github.com/Sergwerty/youtube-views-prediction-ml) 
+**Website:** [youtube-views-prediction-ml.vercel.app](https://youtube-views-prediction-ml.vercel.app/) 
 **Course:** Algorithms and Programming Systems (Machine Learning), French University in Armenia (UFAR), 2026–2027 
 **Data collected:** 30 November and 15 December 2026
 
